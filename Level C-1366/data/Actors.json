@@ -1,0 +1,8 @@
+[
+null,
+{"id":1,"battlerName":"","characterIndex":0,"characterName":"People4","classId":1,"equips":[],"faceIndex":0,"faceName":"People4","traits":[],"initialLevel":1,"maxLevel":99,"name":"王浩","nickname":"","note":"","profile":"初来乍到的流浪者"},
+{"id":2,"battlerName":"Actor3_8","characterIndex":7,"characterName":"Actor3","classId":2,"equips":[0,0,0,0,0],"faceIndex":7,"faceName":"Actor3","traits":[],"initialLevel":1,"maxLevel":99,"name":"白若","nickname":"","note":"","profile":"Level C-1366的原住民"},
+{"id":3,"battlerName":"Actor3_7","characterIndex":6,"characterName":"Actor3","classId":1,"equips":[0,0,0,0,0],"faceIndex":6,"faceName":"Actor3","traits":[],"initialLevel":1,"maxLevel":99,"name":"探险队员1","nickname":"","note":"","profile":"MEG探险队队员"},
+{"id":4,"battlerName":"","characterIndex":3,"characterName":"Actor3","classId":1,"equips":[0,0,0,0,0],"faceIndex":3,"faceName":"Actor3","traits":[],"initialLevel":1,"maxLevel":99,"name":"探险队员2","nickname":"","note":"","profile":"MEG探险队队员"},
+{"id":5,"battlerName":"Actor2_5","characterIndex":4,"characterName":"Actor2","classId":1,"equips":[0,0,0,0,0],"faceIndex":4,"faceName":"Actor2","traits":[],"initialLevel":1,"maxLevel":99,"name":"探险队员3","nickname":"","note":"","profile":"MEG探险队队员"}
+]
